@@ -1,0 +1,40 @@
+h1{
+text-align: center;
+font-size: 36px;
+}
+
+#heading1{
+color: rgb(13, 13, 226);
+
+
+}
+#heading2{
+    color: blueviolet;
+}
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+#vip{
+background-color: antiquewhite;
+display: flex;
+margin: 80px;
+padding-top: 20px;
+border-radius: 20px;
+}
+#vip img{
+    margin-right: 20px;
+    border-radius: 50px;
+}
+#vip:hover{
+    background-color: blue;
+}
+#shipping{
+display: flex;
+margin: 30px;
+
+}
+#mydiiv{
+    margin-left: 20px;
+}
